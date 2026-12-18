@@ -20,7 +20,7 @@ require (
 	github.com/google/osv-scalibr v0.5.3
 	github.com/hashicorp/go-retryablehttp v0.7.8
 	github.com/jackc/pgx/v5 v5.13.0
-	github.com/klauspost/compress v1.20.5
+	github.com/klauspost/compress v1.20.4-0.20261019151349-c2cacb4dcf9f
 	github.com/microcosm-cc/bluemonday v1.0.27
 	github.com/ossf/osv-schema/bindings/go v0.0.0-20261202001121-e511d3e8f516
 	github.com/package-url/packageurl-go v0.1.7
